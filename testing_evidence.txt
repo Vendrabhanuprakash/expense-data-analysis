@@ -1,0 +1,15 @@
+Command: python -m unittest -v
+Python 3.12.14
+test_correct_category_wise_totals (test_analysis.ExpenseAnalysisTests.test_correct_category_wise_totals) ... ok
+test_duplicate_records (test_analysis.ExpenseAnalysisTests.test_duplicate_records) ... ok
+test_empty_datasets (test_analysis.ExpenseAnalysisTests.test_empty_datasets) ... ok
+test_invalid_dates (test_analysis.ExpenseAnalysisTests.test_invalid_dates) ... ok
+test_invalid_expense_amounts (test_analysis.ExpenseAnalysisTests.test_invalid_expense_amounts) ... ok
+test_missing_values (test_analysis.ExpenseAnalysisTests.test_missing_values) ... ok
+test_normal_dataset_processing (test_analysis.ExpenseAnalysisTests.test_normal_dataset_processing) ... ok
+test_single_record_dataset (test_analysis.ExpenseAnalysisTests.test_single_record_dataset) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.590s
+
+OK

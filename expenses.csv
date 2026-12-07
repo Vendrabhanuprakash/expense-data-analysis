@@ -1,0 +1,31 @@
+Expense_ID,Date,Category,Description,Amount
+E001,2026-07-01, food ,Breakfast,85
+E002,2026-07-01,TRANSPORT,Bus pass top-up,450
+E003,2026-07-02,Learning,Python workbook,520
+E004,2026-07-03,Utilities,Mobile data plan,299
+E005,2026-07-04,FOOD,Lunch,145
+E006,2026-07-05,Transport,Metro fare,60
+E007,2026-07-06,Household,Desk lamp,780
+E008,2026-07-07,learning ,Practice notebook,110
+E009,2026-07-08,Food,Groceries,560
+E010,2026-07-09,Health,First-aid supplies,250
+E011,2026-07-10, utilities ,Electricity bill,940
+E012,2026-07-11,household,Cleaning supplies,315
+E013,2026-07-12,Transport,Auto fare,125
+E014,2026-07-13,Health,,180
+E015,2026-07-14,,Small purchase,95
+E016,2026-07-15,Food,Evening snack,70
+E017,2026-07-16,Learning,Online workshop,650
+E018,2026-07-17,Household,Storage boxes,430
+E019,2026-07-18,Utilities,Internet bill,699
+E020,2026-07-19,Transport,Train ticket,220
+E021,2026-07-20,Food,Canteen meal,
+E022,2026-07-21,Health,Personal care,-45
+E023,2026-07-22,Food,Juice,unknown
+E024,2026-02-30,Utilities,Water bill,180
+E025,,Household,Kitchen towel,150
+,2026-07-24,Food,Tea,25
+E027,2026-07-25,Health,Bandage,inf
+E028,2026-07-26,Food,Sample entry,0
+E009,2026-07-08,Food,Groceries,560
+E013,2026-07-12,Transport,Auto fare,125
